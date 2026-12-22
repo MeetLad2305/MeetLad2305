@@ -17,32 +17,28 @@
 
 ---
 
+
 ## 💻 Tech Stack
 
-**Programming Languages**
+### Programming Languages
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,cpp,python&theme=dark" alt="C, C++ and Python">
+</p>
 
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+### Web Technologies
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css&theme=dark" alt="HTML and CSS">
+</p>
 
-**Web Technologies**
+### Database
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=postgres&theme=dark" alt="PostgreSQL">
+</p>
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-**Database**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![DBMS](https://img.shields.io/badge/DBMS-4479A1?style=for-the-badge&logo=databricks&logoColor=white)
-
-**Tools & Platforms**
-
-![Git](https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Code::Blocks](https://img.shields.io/badge/Code%3A%3ABlocks-000000?style=for-the-badge&logo=codeblocks&logoColor=white)
-
----
+### Tools & Platforms
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,windows&theme=dark" alt="Git, GitHub, VS Code and Windows">
+</p>
 
 ## 📂 Projects
 
